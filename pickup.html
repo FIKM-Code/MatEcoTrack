@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+     <h1><marquee behavior="" dire ction="right">MatEcoTrack</marquee></h1>
+    <nav class="navbar">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="pickup.html">Schedule a Pickup</a></li>
+    <li><a href="tips.html">Recycling Tips</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+</nav>  
+</header>
+<section class="form-section">
+<form id="pickupForm">
+<label>Full name<input name="name" type="text" required></label>
+<label>Phone or Email<input name="contact" type="text" required></label>
+<label>Address<input name="address" type="text" required></label>
+<label>Waste type<select name="wasteType" required>
+<option value="">Select</option>
+<option>Plastic</option>
+<option>Glass</option>
+<option>Paper</option>
+<option>Organic</option>
+</select></label>
+<label>Pickup date<input name="date" type="date" required></label>
+<button class="btn" type="submit">Request Pickup</button>
+</form>
+<p id="pickupMessage" class="muted"></p>
+</section>
+
+
+<section class="info-cards">
+<div class="card">
+<h3>How it works</h3>
+<ol>
+<li>Complete the form and choose a date</li>
+<li>We confirm by phone or email</li>
+<li>Our crew collects and sorts at collection centre</li>
+</ol>
+</div>
+<div class="card">
+<h3>Pricing</h3>
+<p>Standard pickup: Free for households in KCCA service zones. Fee applies for bulk/extra services.</p>
+</div>
+</section>
+<footer>
+  <div class="footer-content">
+    <p>© 2025 MatEcoTrack.All rights are reserved.</p>
+
+    <div class="contact-footer">
+      <a href="mailto:MatEcoTrack@gmail.com" target="_blank"><i class="fa fa-envelope"></i></a>
+      <a href="tel:+256709626382"><i class="fa fa-phone"></i></a>
+      <a href="https://wa.me/256709626382" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</body>
+</html>

@@ -1,0 +1,254 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 10px;
+  padding:0; 
+  background:#f7f7f7; 
+  color:#333; 
+  border-radius: 10px;
+}
+.welcome{
+  text-align: center;
+  padding: 15px;
+  font-size: larger;
+}
+.welcome h2{
+  color: #2e7d32;
+
+
+}
+
+.welcome h2:hover{
+  background-color: chartreuse;
+  overflow: hidden;
+  transform: translateY(-5px);
+  
+}
+
+.fik{ 
+  font-weight:800;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  background:#2e7d32; 
+  color:white; 
+  padding:10px 0; 
+  text-align:center; 
+    margin-bottom:20px;
+
+}
+header {
+  background: #006400;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+ align-items: center;
+
+
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  
+}
+
+nav ul { 
+  list-style:none; 
+  padding:0; 
+  margin:0; 
+  display:flex; 
+  justify-content:center; 
+  
+}
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+
+}
+
+
+nav ul li { 
+  margin:0 15px; 
+}
+
+
+
+nav ul li a { 
+  color: azure;
+  text-decoration:none; 
+  font-weight:bold; 
+}
+nav ul li a:hover { 
+  color: palegreen;
+  transform: translateY(-5px);
+}
+
+nav ul li a.active { 
+  text-decoration:underline; 
+}
+.link{
+  background-color: chartreuse;
+}
+.link :hover{
+  color: darkgreen;
+}
+
+.hero { 
+  background:#c8e6c9; 
+  text-align:center; 
+  padding:50px 20px; 
+  color: #006400;
+}
+
+.form-section { 
+  background:white; 
+  margin:10px auto; 
+  padding:20px; 
+  max-width:500px; 
+  border-radius:8px; 
+  box-shadow:0 0 10px rgba(0,0,0,0.1); 
+}
+form input, form select, form button {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+
+#map { 
+  height: 600px;
+  width:100%; 
+  margin-top:20px; 
+}
+
+
+.social-links a { 
+  margin-right:10px; 
+  color:#2e7d32; 
+}
+
+.contact-info i { 
+  margin-right:6px; 
+}
+.contact-info p { 
+  margin:5px 0; 
+}
+footer {
+  background: #006400;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+footer :hover{
+  transform: translateY(-5px);
+
+}
+
+footer .contact-footer a {
+  color: white;
+  margin: 0 8px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+footer .contact-footer a:hover {
+  color: #2e7d32;
+}
+
+button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.services h2{
+  text-align: center;
+  color: #2e7d32;
+}
+
+.touch{
+  background:white; 
+  margin: 30px; 
+  padding:30px; 
+  max-width:500px; 
+  border-radius:8px; 
+  box-shadow:0 0 10px rgba(0,0,0,0.1); 
+
+}
+.touch h4, h2{
+  text-align: center;
+
+}
+.recycling-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+  margin: 20px;
+  padding: 10px;
+}
+
+.recycling-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.recycling-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.recycling-card h3 {
+  margin: 12px 0 6px 0;
+  color: #2e7d32;
+  font-size: 18px;
+}
+
+.recycling-card p {
+  padding: 0 10px 12px 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.recycling-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+footer .social-links a {
+  color: white;
+  margin: 0 10px;
+  font-size: 24px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.eco-card{
+  display: grid;
+  transform: translateY(-5px);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+
+}
+.eco-card h2{
+  color: #2e7d32;
+  font-size: 20px;
+}
+.eco-card :hover{
+  transform: translateY(-5px);
+}
